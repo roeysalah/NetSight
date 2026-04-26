@@ -1,0 +1,45 @@
+---
+description: Project - wide rules for NetSight
+alwaysApply: true
+---
+
+# NetSight Project Rules
+
+This repository is a Python desktop application for real-time network monitoring.
+
+## Main goals
+- Build a professional-quality desktop application
+- Keep the architecture modular and explainable in job interviews
+- Prioritize correctness, maintainability, and clarity
+- Do not generate the whole project in one step
+- Work in small verifiable milestones
+
+## Stack
+- Python 3.12+
+- PySide6 for GUI
+- psutil for network/system stats
+- scapy for packet capture later
+- CSV/JSON export
+- logging module for logs
+
+## Architecture rules
+- Separate UI, monitoring, analysis, models, and services
+- UI must not block while monitoring runs
+- Use signals/slots or a clean event-driven update flow
+- Keep packet capture separate from aggregation logic
+- Keep modules focused and small
+- Avoid giant classes
+
+## Code style
+- Descriptive names
+- Clear class responsibilities
+- Add comments only when useful
+- Prefer readability over cleverness
+- Add error handling around external/system operations
+- Keep the code easy to explain in interviews
+
+## Workflow
+- First propose architecture and file structure
+- Then create skeleton
+- Then implement one subsystem at a time
+- Keep README updated after major milestones
